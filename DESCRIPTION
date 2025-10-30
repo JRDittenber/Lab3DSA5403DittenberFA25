@@ -1,0 +1,18 @@
+Package: Lab3DSA5403DittenberFA25
+Type: Package
+Title: Beta-Binomial Conjugate App
+Version: 0.1.0
+Authors@R: person(
+    "J", "Dittenber",
+    role = c("aut", "cre"),
+    email = "jeffery.r.dittenber-1@ou.edu",
+    comment = "Graduate Student, Applied Statistics"
+  )
+Description: A Shiny app to illustrate the Beta-Binomial conjugate relationship.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Verion: 0.0.0.9000
+Imports: 
+    shiny,
+    ggplot2
